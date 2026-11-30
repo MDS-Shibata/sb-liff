@@ -1,4 +1,4 @@
- const GAS_URL = "https://script.google.com/macros/s/AKfycbwO6QATK2sGCmbrZ2S1jC10zmulMFeuUYR8AGnWIC7hUAk2w3aFeEOUn1hJ4jX8TJNi/exec";
+ const GAS_URL = "https://script.google.com/macros/s/AKfycbwTqwnYrm2orSvSR2Oh_Cwf0g-R--QBLOvEX7AXvgq0wRr6DR9-u1rD6SozrlXW2HrG/exec";
 
 async function main() {
   try {
